@@ -1,0 +1,15 @@
+[
+    {
+        "id": "CMP-101",
+        "type": "Lost",
+        "name": "Calculator",
+        "category": "Electronics",
+        "location": "Block A",
+        "description": "Casio",
+        "reporter": "Jitesh",
+        "contact": "9034400277",
+        "date_reported": "2026-11-30 23:00",
+        "status": "Active",
+        "claimed_by": "N/A"
+    }
+]
